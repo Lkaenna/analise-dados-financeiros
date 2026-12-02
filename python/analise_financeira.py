@@ -77,7 +77,7 @@ gastos_diario = gastos.groupby('Data')['Valor'].sum().abs()
 gastos_diario.plot(kind='line')
 plt.title('Gastos Diarios de Agosto')
 plt.xlabel('Data') 
-plt.ylabel('Valor')
+plt.ylabel('Valor') 
 plt.xticks(rotation=45, ha='right', fontsize =6)
 
 plt.savefig('graficos/gastos_diarios.png', bbox_inches='tight')
