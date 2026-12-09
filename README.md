@@ -8,6 +8,18 @@ A análise busca identificar padrões financeiros, compreender a distribuição 
 
 Os dados utilizados foram anonimizados para preservar a confidencialidade das informações.
 
+## Metodologia e decisões analíticas
+
+A análise foi conduzida separando receitas e despesas, permitindo investigar individualmente o comportamento e a distribuição de cada tipo de movimentação.
+
+Para a análise estatística, foram utilizados indicadores como média, desvio padrão, quartis e intervalo interquartil (IQR).
+
+O método IQR foi aplicado para identificar registros com valores potencialmente atípicos. Esses registros foram tratados como possíveis outliers, não necessariamente como erros, pois podem representar movimentações financeiras legítimas.
+
+As comparações mensais foram utilizadas para observar variações entre os períodos analisados, considerando que a base contempla apenas quatro meses de movimentações.
+
+Na análise financeira, também foi realizada uma distinção entre despesas operacionais e outras saídas financeiras, como a distribuição de lucros, evitando interpretar todas as movimentações de saída como despesas operacionais.
+
 ## Objetivos
 
 - Analisar a distribuição das receitas e despesas.
@@ -39,7 +51,7 @@ Os dados utilizados foram anonimizados para preservar a confidencialidade das in
 - Agrupamentos por mês, fornecedor e plano de contas.
 - Cálculo de médias e desvios padrão.
 - Análise de quartis e intervalo interquartil (IQR).
-- Construção de histogramas, boxplots e mapas de calor.
+- Construção de histogramas, boxplots e mapas de calor.*(As chamadas savefig() podem ser habilitadas conforme a necessidade de reprodução dos gráficos.)*
 - Identificação de possíveis outliers.
 
 ### 3. Análise financeira
@@ -53,9 +65,9 @@ Desenvolvimento de um dashboard no Power BI para complementar a análise realiza
 
 ## Principais resultados e insights
 
-A análise identificou diferenças relevantes no comportamento financeiro entre os meses, além de concentrações de movimentações em determinados planos de contas e fornecedores.
+A análise identificou diferenças relevantes no comportamento financeiro entre os meses. Setembro apresentou o maior volume de saídas financeiras, com aproximadamente R$ 165,5 mil, enquanto agosto registrou a maior receita bruta, com aproximadamente R$ 186 mil.
 
-Também foram identificados registros com valores acima dos limites estatísticos definidos pelo método do intervalo interquartil (IQR), indicando possíveis outliers que merecem investigação.
+Também foram identificadas concentrações de movimentações em determinados planos de contas e fornecedores, além de registros com valores acima dos limites estatísticos definidos pelo método do intervalo interquartil (IQR), indicando possíveis outliers que merecem investigação.
 
 Os resultados detalhados, acompanhados das interpretações, estão disponíveis em `conclusoes_e_insights.md`.
 
