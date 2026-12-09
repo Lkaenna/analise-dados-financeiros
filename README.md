@@ -76,13 +76,23 @@ Os resultados detalhados, acompanhados das interpretações, estão disponíveis
 ```text
 analise-dados-financeiros/
 │
-├── dados_historico/
+├── dashboards/
+│   ├── analise_financeira_complemento.pbix
+│   ├── analise_financeira_complemento.pdf
+│   ├── capa.jpg
+│   ├── despesas_relatorios.jpg
+│   ├── despesas.jpg
+│   ├── receitas_relatorios.jpg
+│   ├── receitas.jpg
+│   └── resultado.jpg
+│
+├── data/
 │   ├── agosto.xlsx
 │   ├── julho.xlsx
 │   ├── junho.xlsx
 │   └── setembro.xlsx
 │
-├── graficos_complemento/
+├── grafics/
 │   ├── despesas_gerais_por_mes.png
 │   ├── despesas_gerais_por_plano.png
 │   ├── distribuicao_quartis_geral.png
@@ -103,19 +113,7 @@ analise-dados-financeiros/
 │   ├── receitas_gerais_por_plano.png
 │   └── tarifa_recebimentos_por_mes.png
 │
-├── power_bi/
-│   ├── analise_financeira_complemento.pbix
-│   └── analise_financeira_complemento.pdf
-│
-├── power_bi_imagens/
-│   ├── capa.jpg
-│   ├── despesas_relatorios.jpg
-│   ├── despesas.jpg
-│   ├── receitas_relatorios.jpg
-│   ├── receitas.jpg
-│   └── resultado.jpg
-│
-├── python/
+├── scr/
 │   └── analise_financeira_completa.py
 │
 ├── conclusoes_e_insights.md
