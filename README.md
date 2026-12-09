@@ -1,173 +1,141 @@
-# Análise de Dados Financeiros
-
-Exploração, tratamento e visualização de movimentações financeiras com Python e Power BI.
+# Análise Financeira: Python e Business Intelligence
 
 ## Sobre o projeto
 
-Este projeto apresenta uma análise das movimentações financeiras de uma empresa durante o mês de agosto, aqui denominada **Empresa Confidencial**.
+Este projeto tem como objetivo realizar uma análise exploratória de dados financeiros, utilizando Python e Power BI para investigar o comportamento das receitas e despesas de uma empresa, denominada aqui de *Empresa Confidencial*, ao longo de quatro meses, de junho a setembro de 2026.
 
-Para preservar a confidencialidade das informações, os nomes dos fornecedores e clientes presentes nos dados foram anonimizados antes da utilização no projeto.
+A análise busca identificar padrões financeiros, compreender a distribuição dos valores, acompanhar a evolução mensal das movimentações e identificar possíveis anomalias nos registros.
 
-A análise foi desenvolvida utilizando Python para o tratamento, exploração e visualização dos dados, e Power BI para a construção de um dashboard interativo.
+Os dados utilizados foram anonimizados para preservar a confidencialidade das informações.
 
-## Objetivo
+## Objetivos
 
-O objetivo do projeto é analisar as movimentações financeiras do mês de agosto, identificando e classificando as despesas de acordo com o plano de contas e os fornecedores, além de analisar os recebimentos, as taxas incidentes sobre as movimentações e o resultado financeiro do período.
+- Analisar a distribuição das receitas e despesas.
+- Identificar os principais planos de contas e fornecedores envolvidos nas movimentações financeiras.
+- Comparar o comportamento financeiro entre os meses.
+- Investigar a dispersão dos valores e possíveis outliers.
+- Analisar taxas, tarifas e impostos.
+- Avaliar a receita após as deduções consideradas no estudo.
+- Desenvolver visualizações que facilitem a interpretação dos resultados.
 
-A análise busca compreender o comportamento das entradas e saídas financeiras e verificar se o mês apresentou resultado positivo ou negativo.
+## Tecnologias e ferramentas
 
-## Tecnologias utilizadas
-
-* Python
-* Pandas
-* Matplotlib
-* Seaborn
-* Power BI
-* DAX
+- **Python:** linguagem utilizada para tratamento, análise e visualização dos dados.
+- **Pandas:** manipulação, limpeza, agrupamento e análise dos dados.
+- **Matplotlib:** construção de visualizações.
+- **Seaborn:** visualização e análise de distribuições.
+- **Power BI:** desenvolvimento de dashboards e análise visual interativa.
 
 ## Etapas do projeto
 
-### 1. Tratamento dos dados
+### 1. Importação e tratamento dos dados
+- Importação de arquivos Excel.
+- Padronização dos nomes das colunas.
+- Consolidação das bases mensais.
+- Conversão e tratamento de datas e valores monetários.
+- Separação dos registros entre receitas e despesas.
 
-Os dados foram inicialmente tratados com Python, incluindo:
+### 2. Análise exploratória
+- Agrupamentos por mês, fornecedor e plano de contas.
+- Cálculo de médias e desvios padrão.
+- Análise de quartis e intervalo interquartil (IQR).
+- Construção de histogramas, boxplots e mapas de calor.
+- Identificação de possíveis outliers.
 
-* limpeza das informações;
-* conversão dos valores financeiros para formato numérico;
-* tratamento das datas;
-* identificação de entradas e saídas;
-* organização das movimentações para análise.
+### 3. Análise financeira
+- Comparação mensal de receitas e despesas.
+- Análise de taxas, tarifas e impostos.
+- Cálculo da receita após as deduções consideradas.
+- Avaliação da participação das saídas financeiras em relação às receitas.
 
-### 2. Análise com Python
+### 4. Business Intelligence
+Desenvolvimento de um dashboard no Power BI para complementar a análise realizada em Python, permitindo explorar os indicadores financeiros por meio de visualizações interativas.
 
-Após o tratamento, foram realizadas análises das movimentações financeiras considerando:
+## Principais resultados e insights
 
-* despesas por plano de contas;
-* despesas por fornecedor;
-* evolução dos gastos ao longo do mês;
-* recebimentos por plano de contas;
-* recebimentos por fornecedor;
-* evolução dos recebimentos;
-* receita bruta e receita líquida;
-* taxas e tarifas;
-* resultado financeiro do período.
+A análise identificou diferenças relevantes no comportamento financeiro entre os meses, além de concentrações de movimentações em determinados planos de contas e fornecedores.
 
-As visualizações foram desenvolvidas utilizando **Matplotlib** e **Seaborn**.
+Também foram identificados registros com valores acima dos limites estatísticos definidos pelo método do intervalo interquartil (IQR), indicando possíveis outliers que merecem investigação.
 
-### 3. Dashboard com Power BI
-
-Os dados tratados foram utilizados na construção de um dashboard interativo no Power BI.
-
-Foram utilizados recursos como:
-
-* cartões de indicadores;
-* gráficos de barras;
-* gráficos de linhas;
-* gráficos de composição;
-* segmentações de dados;
-* matriz hierárquica;
-* medidas DAX;
-* filtros e interação entre os visuais.
-
-## Principais análises
-
-A análise permitiu identificar as principais despesas da Empresa Confidencial por plano de contas e fornecedor, além do comportamento dos gastos ao longo do mês.
-
-Também foi possível analisar os recebimentos, identificar as taxas cobradas sobre as movimentações e calcular a receita líquida e o resultado financeiro do período.
-
-Ao final do mês de agosto, o resultado financeiro analisado foi **positivo**.
-
-## Dashboard
-
-O projeto conta com um dashboard interativo desenvolvido no Power BI, permitindo explorar as movimentações financeiras por diferentes dimensões.
-
-As imagens das páginas do dashboard estão disponíveis na pasta `power_bi_imagens/`.
-
-O arquivo `.pbix` utilizado na construção do dashboard está disponível na pasta `power_bi/`.
-
-### Despesas
-
-![Dashboard de Despesas](power_bi_imagens/Despesas1.png)
-![Dashboard de Despesas](power_bi_imagens/Despesas2.png)
-
-### Receitas
-
-![Dashboard de Despesas](power_bi_imagens/Receita1.png)
-
-### Resultados
-
-![Dashboard de Despesas](power_bi_imagens/Resultado.png)
-
-## Principais insights
-
-### 1. Despesas por plano de contas
-
-A análise permitiu identificar quais planos de contas concentraram os maiores gastos durante o período.
-
-### 2. Comportamento dos recebimentos
-
-Os recebimentos foram analisados ao longo do mês para identificar sua distribuição e comportamento temporal.
-
-### 3. Taxas cobradas sobre os recebimentos
-
-Foram identificadas taxas e tarifas associadas aos recebimentos, permitindo calcular seu impacto sobre a receita bruta e chegar à receita líquida.
-
-### 4. Resultado financeiro
-
-Após a análise das entradas e saídas, o mês de agosto apresentou resultado financeiro positivo.
+Os resultados detalhados, acompanhados das interpretações, estão disponíveis em `conclusoes_e_insights.md`.
 
 ## Estrutura do projeto
 
 ```text
 analise-dados-financeiros/
 │
-├── dados/
-│   └── relatorio_extrato.xlsx
+├── dados_historico/
+│   ├── agosto.xlsx
+│   ├── julho.xlsx
+│   ├── junho.xlsx
+│   └── setembro.xlsx
 │
-├── python/
-│   └── analise.py
+├── graficos_complemento/
+│   ├── despesas_gerais_por_mes.png
+│   ├── despesas_gerais_por_plano.png
+│   ├── distribuicao_quartis_geral.png
+│   ├── distribuicao_quartis_mensal.png
+│   ├── distribuicao_receita_quartis_geral.png
+│   ├── distribuicao_receita_quartis_mensal.png
+│   ├── histograma_despesas.png
+│   ├── histograma_receitas.png
+│   ├── impostos_mensal.png
+│   ├── matriz_despesas.png
+│   ├── matriz_receitas.png
+│   ├── media_da_receita_mensal.png
+│   ├── media_paga_mensal.png
+│   ├── media_paga_por_plano_mensal.png
+│   ├── receita_liquida_mensal.png
+│   ├── receita_bruta_despesas_receita_liquida.png
+│   ├── receitas_gerais_por_mes.png
+│   ├── receitas_gerais_por_plano.png
+│   └── tarifa_recebimentos_por_mes.png
 │
-├── graficos/
-│   ├── despesas_por_plano.png
-│   ├── despesas_por_plano_pie.png
-│   ├── despesas_por_fornecedor.png
-│   ├── gastos_diarios.png
-│   ├── receitas_por_plano.png
-│   ├── receitas_por_fornecedor.png
-│   ├── recebimentos_diarios.png
-│   ├── receita_liquida.png
-│   └── resultado_financeiro.png
-│
-├── powerbi/
-│   └── analise_financeira.pbix
+├── power_bi/
+│   ├── analise_financeira_complemento.pbix
+│   └── analise_financeira_complemento.pdf
 │
 ├── power_bi_imagens/
-│   └── ...
+│   ├── capa.jpg
+│   ├── despesas_relatorios.jpg
+│   ├── despesas.jpg
+│   ├── receitas_relatorios.jpg
+│   ├── receitas.jpg
+│   └── resultado.jpg
 │
+├── python/
+│   └── analise_financeira_completa.py
+│
+├── conclusoes_e_insights.md
+├── LICENSE
 ├── README.md
-└── LICENSE
-```
-
-## Como executar
-
-### Python
-
-Clone o repositório e instale as bibliotecas utilizadas no projeto por meio do arquivo `requirements.txt`:
-
-```bash
-pip install -r requirements.txt
-```
-
-Após a instalação, execute o script de análise:
-
-```bash
-python python/analise.py
-```
-
-Os gráficos gerados serão salvos na pasta `graficos/`.
+└── requirements.txt
 
 ### Power BI
 
 Para visualizar e interagir com o dashboard, abra o arquivo `.pbix` utilizando o **Power BI Desktop**.
+
+#### Visão geral
+
+![Visão geral do dashboard](power_bi_imagens/capa.jpg)
+
+#### Análise de despesas
+
+![Análise de despesas](power_bi_imagens/despesas.jpg)
+
+#### Análise de receitas
+
+![Análise de receitas](power_bi_imagens/receitas.jpg)
+
+
+## Evolução do projeto
+
+O projeto foi iniciado com uma análise exploratória de um único mês, com o objetivo de compreender a estrutura dos dados e identificar os primeiros padrões financeiros.
+
+Posteriormente, a base foi expandida para quatro meses de movimentações, permitindo uma análise mais abrangente, com comparações mensais, investigação da distribuição dos valores, análise estatística e identificação de possíveis outliers.
+
+Essa evolução possibilitou ampliar o escopo da análise e obter uma visão mais consistente do comportamento financeiro da empresa.
+
 
 ## Licença
 
